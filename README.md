@@ -38,7 +38,7 @@ Python package versions are pinned in `requirements.txt`. The contrib build of O
    ```
 
 3. Create the MySQL database and tables by running `setup_database.sql` in MySQL Workbench or the MySQL command-line client. The script includes example courses; edit them to match the courses at your institution.
-4. Create a `.env` file in the project folder based on `.env.example`. Set the application login and MySQL connection values. Keep `.env` private and do not commit it.
+4. Create a local .env file from .env.example, then enter your MySQL connection details and application login credentials.
 5. Start the application:
 
    ```bash
@@ -70,6 +70,4 @@ The `.env` file contains these settings:
 | `DB_NAME` | Database name, usually `j1` |
 | `RECOGNITION_MAX_CONFIDENCE` | Face-match acceptance threshold; higher values may increase false matches |
 
-## Generated data and privacy
 
-The application stores captured face images in `face/`, the trained model in `home.pkl`, and exported attendance reports as `st_at_*.xlsx`. These files can contain sensitive biometric or student data. They are excluded from Git by `.gitignore`; do not publish them.
