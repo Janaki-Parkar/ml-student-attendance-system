@@ -42,7 +42,7 @@ Python package versions are pinned in `requirements.txt`. The contrib build of O
 5. Start the application:
 
    ```bash
-   python t2.py
+   python main.py
    ```
 
 ## Using the application
