@@ -1,0 +1,5 @@
+NumPy 2.2.2
+Pillow 11.1.0
+OpenCV contrib 4.11.0.86
+MySQL Connector 9.2.0
+openpyxl 3.1.5
